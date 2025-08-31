@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Radio Streaming</title>
+<style>
+body { font-family: Arial, sans-serif; text-align: center; background: #222; color: #fff; }
+.container { margin-top: 50px; }
+.song { font-size: 20px; margin: 20px 0; }
+audio { width: 300px; }
+</style>
+<script>
+async function updateSong() {
+    const res = await fetch('get_song.php');
+    const data = await res.json();
+    document.getElementById('currentSong').innerText = data.current_song;
+}
+setInterval(updateSong, 5000); // update setiap 5 detik
+window.onload = updateSong;
+</script>
+</head>
+<body>
+<div class="container">
+    <h1>Radio Streaming - RadioBOSS Icecast</h1>
+    <div class="song">Sedang diputar: <span id="currentSong">Loading...</span></div>
+    <audio controls autoplay>
+        <source src="http://78.129.237.51:23479/stream" type="audio/mpeg">
+        Browser Anda tidak mendukung audio HTML5.
+    </audio>
+</div>
+</body>
+</html>

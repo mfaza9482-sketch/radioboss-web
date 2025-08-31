@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+    color: #fff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #121212;
+    border-bottom: 2px solid #ff6600;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff6600;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+main {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+main h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #ff6600;
+}
+
+.song {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+audio {
+    width: 300px;
+    border-radius: 10px;
+    background: #222;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #121212;
+    border-top: 2px solid #ff6600;
+    margin-top: 50px;
+}
+
+.social a {
+    margin: 0 10px;
+}
+
+.social img {
+    width: 24px;
+    transition: transform 0.3s ease;
+}
+
+.social img:hover {
+    transform: scale(1.2);
+}
